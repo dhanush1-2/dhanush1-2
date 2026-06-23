@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-  <a href="https://dhanush-portfolio.vercel.app" target="_blank">
+  <a href="https://dhanushc.live" target="_blank">
     <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" />
   </a>
   <a href="mailto:dhanush12232002@gmail.com">
@@ -24,7 +24,7 @@
 
 ## 🧠 About Me
 
-I'm an AI/ML Engineer with a strong foundation in machine learning, NLP, and data engineering. I enjoy building end-to-end systems — from raw data pipelines to deployed AI-powered products. My work spans everything from fine-tuning LLMs and building RAG systems to production MLOps pipelines and full-stack AI applications.
+I'm an AI/ML Engineer and MS Data Science student at **Indiana University** (graduating 2026), with a strong foundation in machine learning, NLP, and data engineering. I enjoy building end-to-end systems — from raw data pipelines to deployed AI-powered products. My work spans everything from fine-tuning LLMs and building RAG systems to production MLOps pipelines and full-stack AI applications.
 
 - 🔭 Currently building intelligent systems that bridge AI research and real-world product use cases
 - 🌱 Actively exploring **LLM agents**, **knowledge graphs**, and **MLOps at scale**
@@ -37,6 +37,7 @@ I'm an AI/ML Engineer with a strong foundation in machine learning, NLP, and dat
 
 | Project | What It Does | Stack |
 |---|---|---|
+| [**LLM-Gateway**](https://github.com/dhanush1-2/LLM-Gateway) | Production API gateway unifying OpenAI, Anthropic & Gemini with semantic caching (98% p95 latency reduction), intelligent routing, and circuit breakers | FastAPI, Redis, PostgreSQL, Prometheus, Docker |
 | [**OrgMind**](https://github.com/dhanush1-2/OrgMind) | AI knowledge management system with 12-agent LangGraph pipeline integrating Slack, Notion & GitHub | LangGraph, Groq, Neo4j, ChromaDB, React |
 | [**LodeAI**](https://github.com/dhanush1-2/LodeAI) | AI-driven technical recruitment platform with VS Code integration and Docker-sandboxed code execution | Next.js, TypeScript, Supabase, Claude AI, Docker |
 | [**GraphRAG**](https://github.com/dhanush1-2/GraphRAG) | Knowledge graph + vector search system for SEC filings with multi-hop financial Q&A | Neo4j, ChromaDB, Claude API, SentenceTransformers |
@@ -72,6 +73,7 @@ I'm an AI/ML Engineer with a strong foundation in machine learning, NLP, and dat
 ![Neo4j](https://img.shields.io/badge/Neo4j-008CC1?style=flat-square&logo=neo4j&logoColor=white)
 ![ChromaDB](https://img.shields.io/badge/ChromaDB-FF4785?style=flat-square&logoColor=white)
 ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
 
 **Web & Deployment**
 
@@ -80,6 +82,7 @@ I'm an AI/ML Engineer with a strong foundation in machine learning, NLP, and dat
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
 ![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
+![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=flat-square&logo=prometheus&logoColor=white)
 
 ---
 
