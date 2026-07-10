@@ -29,7 +29,7 @@ I'm an AI/ML Engineer and MS Data Science student at **Indiana University** (gra
 - 🔭 Currently building intelligent systems that bridge AI research and real-world product use cases
 - 🌱 Actively exploring **LLM agents**, **knowledge graphs**, and **MLOps at scale**
 - 💡 Passionate about making AI systems explainable, reliable, and production-ready
-- 📫 Reach me at **dhanush12232002@gmail.com**
+- 📫 Reach me at **dcshekar8@gmail.com**
 
 ---
 
